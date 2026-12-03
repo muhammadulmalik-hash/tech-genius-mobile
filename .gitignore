@@ -1,0 +1,16 @@
+# Node
+node_modules/
+# Android build outputs
+**/build/
+**/local.properties
+# Signing — never commit the keystore or its passwords.
+keystore/
+**/keystore.properties
+*.keystore
+*.jks
+# Generated app icons/splash (produced in CI by @capacitor/assets).
+**/res/mipmap-*/ic_launcher*.png
+**/res/drawable-*/splash.png
+**/res/drawable/splash.png
+# Logs
+*.log

@@ -32,8 +32,10 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # NOTE: no "Set up Android SDK" step — the ubuntu runner already ships
+      # the Android SDK (ANDROID_HOME is pre-set) and android-actions/setup-android@v3
+      # fails on this runner: it tries to sdkmanager-install the obsolete "tools"
+      # package ("Failed to find package 'tools'", run #1, 2026-12-03).
 
       - name: Install dependencies (CBT)
         working-directory: cbt-app

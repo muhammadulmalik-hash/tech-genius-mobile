@@ -47,11 +47,11 @@ jobs:
 
       - name: Generate app icons and splash screens (CBT)
         working-directory: cbt-app
-        run: npx @capacitor/assets generate --icon assets/icon.png --splash assets/splash.png
+        run: npx @capacitor/assets generate --android --iconBackgroundColor '#1287E4' --splashBackgroundColor '#1287E4'
 
       - name: Generate app icons and splash screens (JAMB)
         working-directory: jamb-app
-        run: npx @capacitor/assets generate --icon assets/icon.png --splash assets/splash.png
+        run: npx @capacitor/assets generate --android --iconBackgroundColor '#FFFFFF' --splashBackgroundColor '#FFFFFF'
 
       - name: Restore CBT keystore
         run: |

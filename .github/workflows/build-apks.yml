@@ -55,7 +55,7 @@ jobs:
 
       - name: Restore CBT keystore
         run: |
-          echo "${{ secrets.CBT_KEYSTORE_BASE64 }}" | base64 -d > cbt-app/android/release.keystore
+          echo "${{ secrets.CBT_KEYSTORE_BASE64 }}" | base64 -d > cbt-app/android/app/release.keystore
           cat > cbt-app/android/keystore.properties <<'EOF'
           storeFile=release.keystore
           storePassword=${{ secrets.CBT_KEYSTORE_PASSWORD }}
@@ -65,7 +65,7 @@ jobs:
 
       - name: Restore JAMB keystore
         run: |
-          echo "${{ secrets.JAMB_KEYSTORE_BASE64 }}" | base64 -d > jamb-app/android/release.keystore
+          echo "${{ secrets.JAMB_KEYSTORE_BASE64 }}" | base64 -d > jamb-app/android/app/release.keystore
           cat > jamb-app/android/keystore.properties <<'EOF'
           storeFile=release.keystore
           storePassword=${{ secrets.JAMB_KEYSTORE_PASSWORD }}

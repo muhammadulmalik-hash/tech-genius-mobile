@@ -73,6 +73,11 @@ jobs:
           keyPassword=${{ secrets.JAMB_KEY_PASSWORD }}
           EOF
 
+      # NOTE: gradlew loses its executable bit when pushed via the GitHub API
+      # (the API creates files as 100644), so make it executable here.
+      - name: Make gradlew executable
+        run: chmod +x cbt-app/android/gradlew jamb-app/android/gradlew
+
       - name: Build CBT release APK
         working-directory: cbt-app/android
         run: ./gradlew assembleRelease --no-daemon

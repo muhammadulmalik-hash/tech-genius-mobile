@@ -4,11 +4,13 @@ node_modules/
 **/build/
 **/local.properties
 # Signing — never commit the keystore or its passwords.
+# The release keystore lives only in GitHub Actions secrets.
 keystore/
 **/keystore.properties
 *.keystore
 *.jks
-# Generated app icons/splash (produced in CI by @capacitor/assets).
+# Generated app icons/splash (produced in CI by @capacitor/assets from
+# assets/icon.png and assets/splash.png; not committed).
 **/res/mipmap-*/ic_launcher*.png
 **/res/drawable-*/splash.png
 **/res/drawable/splash.png

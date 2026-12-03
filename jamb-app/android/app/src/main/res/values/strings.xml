@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tech Genius JAMB Practice</string>
+    <string name="title_activity_main">Tech Genius JAMB Practice</string>
+    <string name="package_name">com.techgenius.jambpractice</string>
+    <string name="custom_url_scheme">com.techgenius.jambpractice</string>
+</resources>

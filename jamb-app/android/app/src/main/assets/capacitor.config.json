@@ -1,0 +1,16 @@
+{
+	"android": {
+		"allowMixedContent": false
+	},
+	"appId": "com.techgenius.jambpractice",
+	"appName": "Tech Genius JAMB Practice",
+	"server": {
+		"allowNavigation": [
+			"tech-genius-jamb-practice.vercel.app",
+			"*.paystack.com"
+		],
+		"cleartext": false,
+		"url": "https://tech-genius-jamb-practice.vercel.app"
+	},
+	"webDir": "www"
+}

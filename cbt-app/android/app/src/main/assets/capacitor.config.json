@@ -1,0 +1,16 @@
+{
+	"android": {
+		"allowMixedContent": false
+	},
+	"appId": "com.techgenius.cbt",
+	"appName": "Tech Genius CBT",
+	"server": {
+		"allowNavigation": [
+			"tech-genius-cbt.vercel.app",
+			"*.paystack.com"
+		],
+		"cleartext": false,
+		"url": "https://tech-genius-cbt.vercel.app"
+	},
+	"webDir": "www"
+}
